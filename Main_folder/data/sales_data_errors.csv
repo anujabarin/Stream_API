@@ -1,0 +1,16 @@
+transactionId,date,region,salesperson,productCategory,quantity,unitPrice,totalAmount
+TXN001,2024-01-15,North,Alice Johnson,Electronics,5,299.99,1499.95
+TXN002,2024-01-16,South,Bob Smith
+TXN003,2024-01-17,East,Carol Davis,Clothing,10,49.99,499.90
+TXN004,15-01-2024,North,David Wilson,Home,3,100.00,300.00
+TXN005,2024-13-45,South,Emma Brown,Sports,2,50.00,100.00
+TXN006,2024-01-18,West,Frank Miller,Books,8,25.00,200.00
+TXN007,2024-01-19,North,Grace Lee,Electronics,-5,100.00,-500.00
+TXN008,2024-01-20,South,Henry Garcia,Clothing,abc,30.00,0.00
+TXN009,2024-01-21,East,Isabella Martinez,Home,4,75.00,300.00
+TXN010,2024-01-22,West,Jack Thompson,Sports,3,invalid,150.00
+
+TXN011,2024-01-23,North,Karen White,Books,5,20.00,100.00,extra,columns
+TXN012,2024-01-24,South,Leo Harris,Electronics,2,150.00,300.00
+TXN013,2024-01-25,,Alice Johnson,Clothing,4,40.00,160.00
+TXN014,2024-01-26,East,Bob Smith,Home,6,80.00,480.00
